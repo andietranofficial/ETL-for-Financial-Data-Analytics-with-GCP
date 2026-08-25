@@ -1,0 +1,35 @@
+#Claude
+CLAUDE.md
+Solution Methodology.pdf
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# GCP / gcloud
+*.json
+!Codes/deployment_manager/*.json
+.gcloud/
+key.json
+*-key.json
+service-account*.json
+
+# Spark / Dataproc
+spark-warehouse/
+metastore_db/
+derby.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+
+# Secrets / env
+.env
