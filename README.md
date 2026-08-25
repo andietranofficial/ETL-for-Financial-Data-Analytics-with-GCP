@@ -1,5 +1,9 @@
 # ETL-for-Financial-Data-Analytics-with-GCP
 
+## Architecture
+
+![Architecture diagram](assets/architecture.png)
+
 ## Business Overview
 
 This project builds an efficient ETL pipeline for a financial dataset on Google Cloud Platform, using Infrastructure as Code (IaC) via GCP Deployment Manager to automate and manage infrastructure setup. Defining infrastructure as code makes deployments consistent and repeatable, eliminating variation from manual configuration and making environments easy to reproduce for testing, staging, or development. IaC also enables version control and collaboration, letting teams track changes, review modifications, and roll back when needed. It brings scalability and agility, so infrastructure can be extended or modified quickly as business needs change and organizations can respond to market dynamics. It strengthens disaster recovery, since infrastructure can be recreated from code to minimize downtime and reduce financial and reputational risk after an incident. It also supports cost optimization through templated best practices such as rightsizing instances, spot instances, and auto-scaling. Together, these practices reduce manual errors, improve collaboration, and give the project greater operational efficiency, agility, and scalability.
@@ -33,10 +37,6 @@ This project uses equity financial data from [BseIndia](https://www.bseindia.com
 **Language:** Python, SQL
 
 **Services:** SQL Server, AWS RDS, GCP Compute Engine, GCP Cloud Functions, Apache NiFi, GCP Cloud Storage, GCP BigQuery, GCP Dataproc, GCP Deployment Manager
-
-## Architecture
-
-![Architecture diagram](assets/architecture.png)
 
 ## Key Learning Takeaways
 
